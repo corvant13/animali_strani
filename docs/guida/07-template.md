@@ -1,6 +1,6 @@
 # Template per le voci
 
-Per aggiungere un animale: crea un file `.md` nella cartella del gruppo di appartenenza (es. `docs/animali/01-invertebrati/07-artropodi/03-crostacei/`), con il nome in minuscolo e trattini (`granchio-porcellana.md`), e copia questo modello.
+Per aggiungere un animale: crea un file `.md` nella cartella del gruppo di appartenenza (es. `docs/animali/invertebrati/artropodi/crostacei/`), con il nome in minuscolo e trattini (`granchio-porcellana.md`), e copia questo modello.
 
 ````markdown
 ---
